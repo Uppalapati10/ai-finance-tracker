@@ -1,0 +1,20 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Local DB
+finance.db
+
+# Temporary images
+receipt.jpg
+temp_*
+
+# macOS
+.DS_Store
